@@ -444,7 +444,7 @@ footer a { color: var(--muted); }
   <!-- ===================== Первый экран ===================== -->
   <section class="hero">
     <div class="wrap">
-      <div class="eyebrow"><span data-l="ru">Версия <span class="js-ver">0.7.8</span> · Windows 10 / 11</span><span data-l="en">Version <span class="js-ver">0.7.8</span> · Windows 10 / 11</span></div>
+      <div class="eyebrow"><span data-l="ru">Версия <span class="js-ver">0.7.9</span> · Windows 10 / 11</span><span data-l="en">Version <span class="js-ver">0.7.9</span> · Windows 10 / 11</span></div>
       <h1><span data-l="ru">Windows, настроенная <span class="faint">под&nbsp;игры</span></span><span data-l="en">Windows, tuned <span class="faint">for&nbsp;games</span></span></h1>
       <div class="hero-grid">
         <div>
@@ -453,7 +453,7 @@ footer a { color: var(--muted); }
         </div>
         <div>
           <div class="hero-actions">
-            <a class="btn primary js-dl" href="https://github.com/pirogovv-collab/OPEN/releases/latest/download/OPEN-Setup.exe"><span data-l="ru">Скачать OPEN <span class="js-ver">0.7.8</span></span><span data-l="en">Download OPEN <span class="js-ver">0.7.8</span></span></a>
+            <a class="btn primary js-dl" href="https://github.com/pirogovv-collab/OPEN/releases/latest/download/OPEN-Setup.exe"><span data-l="ru">Скачать OPEN <span class="js-ver">0.7.9</span></span><span data-l="en">Download OPEN <span class="js-ver">0.7.9</span></span></a>
             <a class="btn" href="#demo"><span data-l="ru">Попробовать в браузере</span><span data-l="en">Try it in the browser</span></a>
           </div>
           <div class="hero-meta"><span data-l="ru">x64 · установщик для Windows · нужны права администратора</span><span data-l="en">x64 · Windows installer · requires administrator rights</span></div>
@@ -461,7 +461,7 @@ footer a { color: var(--muted); }
         </div>
       </div>
       <div class="numbers">
-        <div><b>18</b><span data-l="ru">твиков реестра в 6 группах</span><span data-l="en">registry tweaks in 6 groups</span></div>
+        <div><b>29</b><span data-l="ru">твиков реестра в 7 группах</span><span data-l="en">registry tweaks in 7 groups</span></div>
         <div><b>3</b><span data-l="ru">пресета: Киберспорт, Баланс, Качество</span><span data-l="en">presets: Esports, Balanced, Quality</span></div>
         <div><b>20</b><span data-l="ru">игр узнаёт автопилот</span><span data-l="en">games the autopilot recognizes</span></div>
         <div><b>8</b><span data-l="ru">игр с настройками внутри игры</span><span data-l="en">games with in-game settings</span></div>
@@ -540,12 +540,12 @@ footer a { color: var(--muted); }
           <div class="eyebrow"><span data-l="ru">Справочник</span><span data-l="en">Reference</span></div>
           <h2><span data-l="ru">Что именно меняет OPEN</span><span data-l="en">Exactly what OPEN changes</span></h2>
         </div>
-        <p data-l="ru">Все 18 твиков вкладки «Оптимизация»: ключ реестра, значение Windows по умолчанию и значение OPEN. «Нет значения» значит, что по умолчанию параметра нет, и откат его удаляет.</p>
-        <p data-l="en">All 18 tweaks from the Optimization tab: the registry key, the Windows default and the OPEN value. "Not set" means the parameter doesn't exist by default, and reverting deletes it.</p>
+        <p data-l="ru">Все 29 твиков вкладки «Оптимизация»: ключ реестра, значение Windows по умолчанию и значение OPEN. «Нет значения» значит, что по умолчанию параметра нет, и откат его удаляет.</p>
+        <p data-l="en">All 29 tweaks from the Optimization tab: the registry key, the Windows default and the OPEN value. "Not set" means the parameter doesn't exist by default, and reverting deletes it.</p>
       </div>
       <div class="filters" id="tweak-filters"></div>
       <div class="table-wrap"><table id="tweak-table"></table></div>
-      <p class="note"><span data-l="ru">Твики NVIDIA пишутся в профиль драйвера и применяются, только если найдена видеокарта NVIDIA. Ключ сокращён, полный путь: HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e968-e325-11ce-bfc1-08002be10318}\0000.</span><span data-l="en">NVIDIA tweaks go into the driver profile and apply only when an NVIDIA card is found. The key is shortened; the full path is HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e968-e325-11ce-bfc1-08002be10318}\0000.</span></p>
+      <p class="note"><span data-l="ru">Твики NVIDIA и AMD применяются, только если найдена видеокарта этого производителя. Ключ видеокарты сокращён до NV, полный путь: HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e968-e325-11ce-bfc1-08002be10318}\0000. MM — это HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Multimedia\SystemProfile.</span><span data-l="en">NVIDIA and AMD tweaks apply only when a card from that vendor is found. The GPU key is shortened to NV; the full path is HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e968-e325-11ce-bfc1-08002be10318}\0000. MM is HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Multimedia\SystemProfile.</span></p>
     </div>
   </section>
 
@@ -674,7 +674,7 @@ footer a { color: var(--muted); }
       <div class="install">
         <ol class="steps">
           <li><div><h3><span data-l="ru">Скачайте установщик</span><span data-l="en">Download the installer</span></h3>
-            <p data-l="ru">Файл OPEN-Setup-<span class="js-ver">0.7.8</span>.exe лежит на странице релизов GitHub.</p><p data-l="en">OPEN-Setup-<span class="js-ver">0.7.8</span>.exe is on the GitHub releases page.</p><p class="terms-note" data-l="ru">Как пользоваться каждой вкладкой, написано в <a href="manual.html">руководстве</a>. Устанавливая OPEN, вы принимаете <a href="terms.html">пользовательское соглашение</a>.</p><p class="terms-note" data-l="en">The <a href="manual.html">user guide</a> explains every tab. By installing OPEN you accept the <a href="terms.html">Terms of Use</a>.</p></div></li>
+            <p data-l="ru">Файл OPEN-Setup-<span class="js-ver">0.7.9</span>.exe лежит на странице релизов GitHub.</p><p data-l="en">OPEN-Setup-<span class="js-ver">0.7.9</span>.exe is on the GitHub releases page.</p><p class="terms-note" data-l="ru">Как пользоваться каждой вкладкой, написано в <a href="manual.html">руководстве</a>. Устанавливая OPEN, вы принимаете <a href="terms.html">пользовательское соглашение</a>.</p><p class="terms-note" data-l="en">The <a href="manual.html">user guide</a> explains every tab. By installing OPEN you accept the <a href="terms.html">Terms of Use</a>.</p></div></li>
           <li><div><h3><span data-l="ru">Запустите и разрешите права администратора</span><span data-l="en">Run it and allow administrator rights</span></h3>
             <p data-l="ru">Без них OPEN не сможет менять системный раздел реестра и считать кадры. Если SmartScreen покажет предупреждение, нажмите «Подробнее» и «Выполнить в любом случае».</p>
             <p data-l="en">OPEN needs them to change the system part of the registry and count frames. If SmartScreen shows a warning, click "More info" and "Run anyway".</p></div></li>
@@ -689,7 +689,7 @@ footer a { color: var(--muted); }
           <dl>
             <div><dt><span data-l="ru">Система</span><span data-l="en">System</span></dt><dd>Windows 10 / 11, 64-bit</dd></div>
             <div><dt><span data-l="ru">Права</span><span data-l="en">Rights</span></dt><dd><span data-l="ru">Администратор. Автозапуск с Windows идёт через запланированную задачу, поэтому UAC при входе не спрашивает.</span><span data-l="en">Administrator. Autostart runs through a scheduled task, so UAC doesn't ask at sign-in.</span></dd></div>
-            <div><dt><span data-l="ru">Видеокарта</span><span data-l="en">Graphics card</span></dt><dd><span data-l="ru">Любая. Твики и профиль NVIDIA включаются только на NVIDIA.</span><span data-l="en">Any. NVIDIA tweaks and the NVIDIA profile apply only on NVIDIA.</span></dd></div>
+            <div><dt><span data-l="ru">Видеокарта</span><span data-l="en">Graphics card</span></dt><dd><span data-l="ru">Любая. Твики NVIDIA и AMD включаются только на своих видеокартах, для Radeon и Intel Arc есть отдельные подсказки.</span><span data-l="en">Any. NVIDIA and AMD tweaks apply only on their own cards; Radeon and Intel Arc get their own tips.</span></dd></div>
             <div><dt><span data-l="ru">Настройки</span><span data-l="en">Settings</span></dt><dd><code>%AppData%\OPEN\settings.json</code></dd></div>
             <div><dt><span data-l="ru">Модуль «Запрет»</span><span data-l="en">Zapret module</span></dt><dd><code>%LocalAppData%\OPEN\zapret</code></dd></div>
             <div><dt><span data-l="ru">Интернет</span><span data-l="en">Internet</span></dt><dd><span data-l="ru">Только для обновлений, замера DNS и скачивания «Запрета».</span><span data-l="en">Only for updates, DNS latency checks and downloading Zapret.</span></dd></div>
@@ -707,11 +707,28 @@ footer a { color: var(--muted); }
           <div class="eyebrow"><span data-l="ru">История версий</span><span data-l="en">Version history</span></div>
           <h2><span data-l="ru">Что менялось</span><span data-l="en">What changed</span></h2>
         </div>
-        <p data-l="ru">При первом запуске новой версии твики сбрасываются к настройкам Windows, затем OPEN предлагает авто-настройку. DNS, удалённые приложения, автозагрузка и профиль NVIDIA при этом не трогаются.</p>
-        <p data-l="en">On the first launch of a new version tweaks reset to Windows defaults, then OPEN offers auto-setup. DNS, removed apps, startup items and the NVIDIA profile aren't touched.</p>
+        <p data-l="ru">При первом запуске новой версии твики сбрасываются к настройкам Windows, затем OPEN предлагает авто-настройку. DNS, удалённые приложения и автозагрузка при этом не трогаются.</p>
+        <p data-l="en">On the first launch of a new version tweaks reset to Windows defaults, then OPEN offers auto-setup. DNS, removed apps and startup items aren't touched.</p>
       </div>
       <div class="versions" id="versions-list">
-        <details open data-ver="0.7.8">
+        <details open data-ver="0.7.9">
+          <summary><b>0.7.9</b><span><span data-l="ru">Расширенный буст, лучшие ядра и честные твики</span><span data-l="en">Extended boost, best cores and honest tweaks</span></span></summary>
+          <ul data-l="ru">
+            <li><b>Буст всегда.</b> При запуске каждой игры: ядра, режим питания «Максимальная производительность», фон ниже приоритетом, приоритет диска. После игры всё возвращается.</li>
+            <li><b>Лучшие ядра.</b> Скан скорости каждого ядра, ядра только для игры и отдельные ядра для фоновых программ.</li>
+            <li><b>Что ограничивало FPS.</b> После игры видно, упёрлась ли она в видеокарту, процессор или лимит кадров, и советы под ваше железо, включая Radeon и Intel Arc.</li>
+            <li><b>Проверка системы.</b> Сбросившиеся твики, XMP, Memory Integrity, двухканальная память, ReBAR, драйвер, оверлеи.</li>
+            <li><b>Только то, что работает.</b> Убраны твики, которые не действовали или вредили, добавлено 18 новых. Исправлены визуальные эффекты и очистка памяти. Обновления проверяются по SHA-256.</li>
+          </ul>
+          <ul data-l="en">
+            <li><b>Boost always on.</b> On every game start: cores, Best performance power mode, background at lower priority, disk priority. Everything returns after the game.</li>
+            <li><b>Best cores.</b> A per-core speed scan, cores for the game only and separate cores for background apps.</li>
+            <li><b>What limited FPS.</b> After a game you see whether it hit the GPU, the CPU or a frame cap, with tips for your hardware, Radeon and Intel Arc included.</li>
+            <li><b>System check.</b> Reset tweaks, XMP, Memory Integrity, dual-channel memory, ReBAR, driver, overlays.</li>
+            <li><b>Only what works.</b> Tweaks that did nothing or did harm are removed, 18 new ones added. Visual effects and memory cleanup are fixed. Updates are verified by SHA-256.</li>
+          </ul>
+        </details>
+        <details data-ver="0.7.8">
           <summary><b>0.7.8</b><span><span data-l="ru">Пресеты графики, PUBG и быстрые ядра</span><span data-l="en">Graphics presets, PUBG and fast cores</span></span></summary>
           <ul data-l="ru">
             <li><b>Пресеты графики.</b> GTA V RP: Ultra FPS, Соревновательный, Баланс, Красиво. CS2: Соревновательный, Баланс, Красиво.</li>
@@ -862,8 +879,8 @@ footer a { color: var(--muted); }
           <p data-l="ru">OPEN не внедряется в игры и не читает их память. Он меняет настройки Windows, драйвера и файлы графики игр, то же самое можно сделать вручную. Модуль «Запрет» на время Valorant, LoL, FACEIT и ESEA сам выключается.</p>
           <p data-l="en">OPEN doesn't inject into games or read their memory. It changes Windows, driver and game graphics settings, which you could change by hand. The Zapret module turns itself off during Valorant, LoL, FACEIT and ESEA.</p></details>
         <details><summary><span data-l="ru">У меня видеокарта AMD или Intel. OPEN подойдёт?</span><span data-l="en">I have an AMD or Intel GPU. Will OPEN work?</span></summary>
-          <p data-l="ru">Да. Твики NVIDIA и импорт профиля драйвера просто пропускаются, всё остальное работает: Windows, сеть, ввод, игры, оверлей, замеры.</p>
-          <p data-l="en">Yes. NVIDIA tweaks and the driver profile import are skipped; everything else works: Windows, network, input, games, overlay, benchmarks.</p></details>
+          <p data-l="ru">Да. Твики NVIDIA просто пропускаются, для AMD есть свой твик, а для Radeon и Intel Arc — подсказки после игры. Всё остальное работает: Windows, сеть, ввод, игры, буст, оверлей, замеры.</p>
+          <p data-l="en">Yes. NVIDIA tweaks are skipped, AMD has its own tweak, and Radeon and Intel Arc get tips after each game. Everything else works: Windows, network, input, games, boost, overlay, benchmarks.</p></details>
         <details><summary><span data-l="ru">Как всё вернуть?</span><span data-l="en">How do I undo everything?</span></summary>
           <p data-l="ru">Кнопка «Откатить всё» на главной вернёт все твики к значениям, которые были до OPEN. Отдельный твик выключается своим переключателем. Удалённые встроенные приложения возвращаются через Microsoft Store, а для всей системы есть точка восстановления.</p>
           <p data-l="en">"Revert all" on Home returns every tweak to its value before OPEN. A single tweak is turned off with its own toggle. Removed built-in apps come back from the Microsoft Store, and there's a restore point for the whole system.</p></details>
@@ -886,7 +903,7 @@ footer a { color: var(--muted); }
 
       <div class="cta">
         <h2><span data-l="ru">Поставьте OPEN и сравните FPS до и после</span><span data-l="en">Install OPEN and compare FPS before and after</span></h2>
-        <a class="btn primary js-dl" href="https://github.com/pirogovv-collab/OPEN/releases/latest/download/OPEN-Setup.exe"><span data-l="ru">Скачать OPEN <span class="js-ver">0.7.8</span></span><span data-l="en">Download OPEN <span class="js-ver">0.7.8</span></span></a>
+        <a class="btn primary js-dl" href="https://github.com/pirogovv-collab/OPEN/releases/latest/download/OPEN-Setup.exe"><span data-l="ru">Скачать OPEN <span class="js-ver">0.7.9</span></span><span data-l="en">Download OPEN <span class="js-ver">0.7.9</span></span></a>
       </div>
       <footer>
         <span>OPEN · 2026</span>
@@ -902,7 +919,7 @@ footer a { color: var(--muted); }
 
 <script>
 (() => {
-  // ============== Данные (взяты из кода OPEN 0.7.8) ==============
+  // ============== Данные (взяты из кода OPEN 0.7.9) ==============
   const ICONS = {
     home: "M12 3L3 11h3v9h4v-6h4v6h4v-9h3z",
     bolt: "M13 2L4 14h7l-1 8 10-13h-7z",
@@ -922,64 +939,85 @@ footer a { color: var(--muted); }
     { id: "nv", ru: "NVIDIA", en: "NVIDIA" },
     { id: "pow", ru: "Питание", en: "Power" },
     { id: "net", ru: "Сеть", en: "Network" },
-    { id: "inp", ru: "Мышь и клавиатура", en: "Mouse & keyboard" }
+    { id: "inp", ru: "Мышь", en: "Mouse" },
+    { id: "bg", ru: "Фон и обновления", en: "Background & updates" }
   ];
   const NV = "HKLM\\…\\Class\\{4d36e968…}\\0000";
   const MM = "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile";
   const TWEAKS = [
-    { id: "win.priority_separation", g: "win", key: "HKLM\\SYSTEM\\CurrentControlSet\\Control\\PriorityControl", p: "Win32PrioritySeparation", d: "2", v: "0x26 (38)",
-      ru: ["Приоритет переднего плана", "Больше квантов CPU активному игровому окну."], en: ["Foreground priority", "More CPU quanta for the active game window."] },
     { id: "win.gamedvr_policy", g: "win", key: "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\GameDVR", p: "AllowGameDVR", d: null, v: "0",
-      ru: ["Отключить GameDVR (политика)", "Убирает фоновую запись Xbox Game Bar: меньше нагрузки и подфризов."], en: ["Disable GameDVR (policy)", "Removes Xbox Game Bar background recording: less overhead and fewer stutters."] },
+      ru: ["Отключить GameDVR (политика)", "Убирает фоновую запись Xbox Game Bar — меньше оверхеда и микрофризов."], en: ["Disable GameDVR (policy)", "Removes Xbox Game Bar background recording — less overhead and fewer micro-stutters."] },
     { id: "win.gamedvr_user", g: "win", key: "HKCU\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\GameDVR", p: "GameDVR_Enabled", d: "1", v: "0",
-      ru: ["Отключить GameDVR (пользователь)", "То же самое в профиле пользователя."], en: ["Disable GameDVR (user)", "The same in the user profile."] },
+      ru: ["Отключить GameDVR (пользователь)", "GameDVR_Enabled = 0 в профиле пользователя."], en: ["Disable GameDVR (user)", "GameDVR_Enabled = 0 in the user profile."] },
     { id: "sys.fast_startup_off", g: "win", key: "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Session Manager\\Power", p: "HiberbootEnabled", d: "1", v: "0",
-      ru: ["Отключить быстрый запуск", "Чистая загрузка Windows, драйверы стартуют заново."], en: ["Disable Fast Startup", "Clean Windows boot, drivers start fresh."] },
+      ru: ["Отключить быстрый запуск (Fast Startup)", "HiberbootEnabled = 0 — чистая загрузка Windows, стабильнее драйверы и состояние системы."], en: ["Disable Fast Startup", "HiberbootEnabled = 0 — clean Windows boot, more stable drivers and system state."] },
     { id: "sys.mmcss_games_priority", g: "win", key: MM + "\\Tasks\\Games", p: "Priority", d: "2", v: "6",
-      ru: ["Высокий приоритет задач «Games»", "Профиль MMCSS для игр получает высокий приоритет CPU."], en: ["High priority for “Games” tasks", "The MMCSS games profile gets high CPU priority."] },
+      ru: ["Планировщик: высокий приоритет задач «Games»", "MMCSS-профиль Games: GPU/CPU-приоритет и Scheduling Category = High."], en: ["Scheduler: high priority for “Games” tasks", "MMCSS Games profile: GPU/CPU priority and Scheduling Category = High."] },
     { id: "sys.games_scheduling", g: "win", key: MM + "\\Tasks\\Games", p: "Scheduling Category", d: "Medium", v: "High",
-      ru: ["Категория «Games» = High", "Мультимедиа-задачи игр планируются в первую очередь."], en: ["“Games” category = High", "Game multimedia tasks are scheduled first."] },
+      ru: ["Планировщик: категория «Games» = High", "Scheduling Category = High для мультимедиа-задач игр."], en: ["Scheduler: “Games” category = High", "Scheduling Category = High for game multimedia tasks."] },
+    { id: "win.gamebar_panel_off", g: "win", key: "HKCU\\Software\\Microsoft\\GameBar", p: "ShowStartupPanel", d: null, v: "0",
+      ru: ["Не показывать панель Game Bar при запуске игры", "Убирает всплывающую подсказку Xbox Game Bar в начале игры. Сам Game Bar остаётся — он нужен Windows для выбора быстрых ядер."], en: ["Don't show the Game Bar panel when a game starts", "Removes the Xbox Game Bar pop-up at the start of a game. Game Bar itself stays — Windows needs it to pick fast cores."] },
+    { id: "win.gamebar_hotkey_off", g: "win", key: "HKCU\\Software\\Microsoft\\GameBar", p: "UseNexusForGameBarEnabled", d: null, v: "0",
+      ru: ["Отключить вызов Game Bar по Win+G", "Панель не откроется случайно посреди игры. Если пользуетесь Game Bar — не включайте."], en: ["Disable opening Game Bar with Win+G", "The panel won't open by accident mid-game. If you use Game Bar, leave this off."] },
+    { id: "win.app_capture_off", g: "win", key: "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\GameDVR", p: "AppCaptureEnabled", d: null, v: "0",
+      ru: ["Отключить захват экрана Xbox (App Capture)", "Windows перестаёт держать наготове запись экрана в играх — меньше нагрузка на видеокарту и диск."], en: ["Disable Xbox screen capture (App Capture)", "Windows stops keeping screen recording ready in games — less load on the GPU and disk."] },
+    { id: "win.transparency_off", g: "win", key: "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Themes\\Personalize", p: "EnableTransparency", d: "1", v: "0",
+      ru: ["Отключить прозрачность окон", "Без эффекта стекла у панели задач и меню композитор Windows (DWM) меньше нагружает видеокарту — заметно на слабых и встроенных GPU."], en: ["Disable window transparency", "Without the glass effect on the taskbar and menus, the Windows compositor (DWM) loads the GPU less — noticeable on weak and integrated GPUs."] },
+    { id: "sys.paging_executive", g: "win", key: "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Session Manager\\Memory Management", p: "DisablePagingExecutive", d: "0", v: "1", reboot: true,
+      ru: ["Держать ядро Windows в оперативной памяти", "Ядро и драйверы не выгружаются в файл подкачки — меньше подвисаний после сворачивания игры. Полезно при 16 ГБ ОЗУ и больше. Нужна перезагрузка."], en: ["Keep the Windows kernel in RAM", "The kernel and drivers are not paged out — fewer hangs after alt-tabbing out of a game. Useful with 16 GB RAM or more. Requires a restart."] },
+    { id: "sys.ntfs_last_access_off", g: "win", key: "HKLM\\SYSTEM\\CurrentControlSet\\Control\\FileSystem", p: "NtfsDisableLastAccessUpdate", d: "0x80000002", v: "0x80000001", reboot: true,
+      ru: ["Не записывать время открытия файлов", "Windows не делает лишнюю запись на диск при каждом чтении файла — игры с тысячами мелких файлов грузятся чуть быстрее. Нужна перезагрузка."], en: ["Don't record file access times", "Windows skips an extra disk write on every file read — games with thousands of small files load a bit faster. Requires a restart."] },
     { id: "win.hw_sched", g: "gpu", key: "HKLM\\SYSTEM\\CurrentControlSet\\Control\\GraphicsDrivers", p: "HwSchMode", d: "1", v: "2", reboot: true,
-      ru: ["Аппаратное планирование GPU (HAGS)", "Эффект зависит от видеокарты и драйвера."], en: ["Hardware-accelerated GPU scheduling", "The effect depends on the GPU and driver."] },
-    { id: "nv.vsync_off", g: "nv", key: NV, p: "VSyncControl", d: null, v: "0",
-      ru: ["V-Sync Off", "Вертикальная синхронизация выключена в профиле драйвера."], en: ["V-Sync Off", "Vertical sync is off in the driver profile."] },
-    { id: "nv.low_latency", g: "nv", key: NV, p: "LowLatencyMode", d: null, v: "1",
-      ru: ["Low Latency Mode", "Меньше кадров в очереди драйвера, ниже задержка."], en: ["Low Latency Mode", "Fewer frames queued in the driver, lower latency."] },
-    { id: "nv.shader_cache", g: "nv", key: NV, p: "OpcodeCaching", d: null, v: "1",
-      ru: ["Кэш шейдеров", "Повторные загрузки шейдеров идут быстрее."], en: ["Shader cache", "Repeated shader loads are faster."] },
-    { id: "nv.powermizer_max", g: "pow", key: NV, p: "PowerMizerEnable", d: null, v: "1",
-      ru: ["NVIDIA: максимальная производительность", "Видеокарта не сбрасывает частоты в игре."], en: ["NVIDIA: prefer max performance", "The GPU doesn't drop clocks while gaming."] },
-    { id: "net.throttling_off", g: "net", key: MM, p: "NetworkThrottlingIndex", d: "10", v: "0xFFFFFFFF",
-      ru: ["Отключить сетевой троттлинг", "Снимает лимит, который Windows ставит сети при воспроизведении медиа."], en: ["Disable network throttling", "Removes the limit Windows puts on the network during media playback."] },
-    { id: "net.system_responsiveness", g: "net", key: MM, p: "SystemResponsiveness", d: "20", v: "0",
-      ru: ["SystemResponsiveness = 0", "Играм достаётся максимум ресурсов планировщика MMCSS."], en: ["SystemResponsiveness = 0", "Games get the maximum MMCSS scheduler resources."] },
+      ru: ["Аппаратное планирование GPU (HAGS)", "HwSchMode = 2. Требуется перезагрузка. Эффект зависит от GPU/драйвера."], en: ["Hardware-accelerated GPU scheduling (HAGS)", "HwSchMode = 2. Reboot required. The effect depends on the GPU/driver."] },
+    { id: "amd.ulps_off", g: "gpu", key: NV, p: "EnableUlps", d: "1", v: "0", reboot: true,
+      ru: ["AMD: отключить глубокий сон видеокарты (ULPS)", "Radeon не уходит в режим сверхнизкого питания — меньше статтеров при выходе из простоя и проблем с двумя видеокартами. На ноутбуке с Radeon уменьшит время от батареи. Нужна перезагрузка."], en: ["AMD: disable GPU deep sleep (ULPS)", "Radeon doesn't enter ultra-low power state — fewer stutters when leaving idle and fewer dual-GPU issues. On a Radeon laptop it reduces battery life. Requires a restart."] },
+    { id: "nv.force_p0", g: "nv", key: NV, p: "DisableDynamicPstate", d: null, v: "1", reboot: true,
+      ru: ["NVIDIA: держать максимальные частоты всегда (P0)", "Видеокарта не сбрасывает частоты между кадрами — ровнее время кадра в играх с рваной нагрузкой. Минус: выше температура и потребление даже на рабочем столе. Нужна перезагрузка."], en: ["NVIDIA: always keep maximum clocks (P0)", "The GPU doesn't drop clocks between frames — steadier frame times in games with uneven load. Downside: higher temperature and power draw even on the desktop. Requires a restart."] },
+    { id: "power.throttling_off", g: "pow", key: "HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\PowerThrottling", p: "PowerThrottlingOff", d: null, v: "1",
+      ru: ["Отключить энергосберегающий троттлинг программ", "Windows перестаёт замедлять фоновые программы (Power Throttling). Игре это уже отключает буст, так что твик нужен для стримов и записи. На ноутбуке от батареи уменьшит время работы."], en: ["Disable power throttling of apps", "Windows stops slowing down background apps (Power Throttling). Boost already does this for the game, so this tweak is for streaming and recording. On a laptop on battery it reduces runtime."] },
+    { id: "power.usb_suspend_off", g: "pow", key: "HKLM\\SYSTEM\\CurrentControlSet\\Services\\USB", p: "DisableSelectiveSuspend", d: null, v: "1",
+      ru: ["Не усыплять USB-порты", "Windows не отключает питание USB для экономии — мышь, клавиатура и гарнитура не «просыпаются» с задержкой и не пропадают. Нужна перезагрузка."], en: ["Don't put USB ports to sleep", "Windows doesn't cut USB power to save energy — mouse, keyboard and headset don't wake up late or drop out. Requires a restart."] },
+    { id: "net.throttling_off", g: "net", key: MM, p: "NetworkThrottlingIndex", d: "0xA (10)", v: "0xFFFFFFFF",
+      ru: ["Отключить сетевой троттлинг", "NetworkThrottlingIndex = 0xFFFFFFFF — снимает лимит мультимедиа-троттлинга."], en: ["Disable network throttling", "NetworkThrottlingIndex = 0xFFFFFFFF — removes the multimedia throttling limit."] },
+    { id: "net.system_responsiveness", g: "net", key: MM, p: "SystemResponsiveness", d: "0x14 (20)", v: "0xA (10)",
+      ru: ["SystemResponsiveness = 10", "SystemResponsiveness = 10: фоновым задачам резервируется 10% процессора вместо 20%, остальное — играм и звуку (MMCSS)."], en: ["SystemResponsiveness = 10", "SystemResponsiveness = 10: background tasks get 10% of the CPU reserved instead of 20%, the rest goes to games and audio (MMCSS)."] },
     { id: "mouse.accel_speed", g: "inp", key: "HKCU\\Control Panel\\Mouse", p: "MouseSpeed", d: "1", v: "0",
-      ru: ["Отключить акселерацию мыши", "Курсор двигается ровно 1:1."], en: ["Disable mouse acceleration", "The cursor moves exactly 1:1."] },
+      ru: ["Мышь: отключить акселерацию", "MouseSpeed = 0 — убирает ускорение указателя, движение 1:1."], en: ["Mouse: disable acceleration", "MouseSpeed = 0 — removes pointer acceleration, 1:1 movement."] },
     { id: "mouse.accel_threshold1", g: "inp", key: "HKCU\\Control Panel\\Mouse", p: "MouseThreshold1", d: "6", v: "0",
-      ru: ["Порог акселерации #1", "Выключается вместе с акселерацией."], en: ["Acceleration threshold #1", "Off together with acceleration."] },
+      ru: ["Мышь: порог акселерации #1", "MouseThreshold1 = 0."], en: ["Mouse: acceleration threshold #1", "MouseThreshold1 = 0."] },
     { id: "mouse.accel_threshold2", g: "inp", key: "HKCU\\Control Panel\\Mouse", p: "MouseThreshold2", d: "10", v: "0",
-      ru: ["Порог акселерации #2", "Выключается вместе с акселерацией."], en: ["Acceleration threshold #2", "Off together with acceleration."] },
-    { id: "mouse.data_queue", g: "inp", key: "HKLM\\SYSTEM\\CurrentControlSet\\Services\\mouclass\\Parameters", p: "MouseDataQueueSize", d: "100", v: "20", reboot: true,
-      ru: ["Очередь данных мыши", "Меньше буферизация ввода."], en: ["Mouse data queue", "Less input buffering."] },
-    { id: "kbd.data_queue", g: "inp", key: "HKLM\\SYSTEM\\CurrentControlSet\\Services\\kbdclass\\Parameters", p: "KeyboardDataQueueSize", d: "100", v: "20", reboot: true,
-      ru: ["Очередь данных клавиатуры", "Меньше буферизация нажатий, ниже инпут-лаг."], en: ["Keyboard data queue", "Less keystroke buffering, lower input lag."] }
+      ru: ["Мышь: порог акселерации #2", "MouseThreshold2 = 0."], en: ["Mouse: acceleration threshold #2", "MouseThreshold2 = 0."] },
+    { id: "bg.delivery_optimization_off", g: "bg", key: "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\DeliveryOptimization", p: "DODownloadMode", d: null, v: "0",
+      ru: ["Не раздавать обновления другим компьютерам", "Windows перестаёт отдавать скачанные обновления чужим ПК через ваш интернет (Delivery Optimization) — канал и диск свободны для игры. Обновления скачиваются как обычно."], en: ["Don't share updates with other PCs", "Windows stops uploading downloaded updates to other PCs over your connection (Delivery Optimization) — bandwidth and disk stay free for the game. Updates download as usual."] },
+    { id: "bg.wu_drivers_off", g: "bg", key: "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsUpdate", p: "ExcludeWUDriversInQualityUpdate", d: null, v: "1",
+      ru: ["Не ставить драйверы через Windows Update", "Windows не заменит сама драйвер видеокарты на старый или урезанный. Драйверы тогда обновляйте вручную (NVIDIA App, AMD Software, Intel)."], en: ["Don't install drivers via Windows Update", "Windows won't replace your GPU driver with an old or stripped one on its own. Update drivers manually then (NVIDIA App, AMD Software, Intel)."] },
+    { id: "bg.edge_startup_boost_off", g: "bg", key: "HKLM\\SOFTWARE\\Policies\\Microsoft\\Edge", p: "StartupBoostEnabled", d: null, v: "0",
+      ru: ["Edge: не запускаться вместе с Windows", "Отключает «ускорение запуска» Microsoft Edge — его процессы не висят в памяти, пока браузер закрыт."], en: ["Edge: don't start with Windows", "Disables Microsoft Edge Startup Boost — its processes don't sit in memory while the browser is closed."] },
+    { id: "bg.edge_background_off", g: "bg", key: "HKLM\\SOFTWARE\\Policies\\Microsoft\\Edge", p: "BackgroundModeEnabled", d: null, v: "0",
+      ru: ["Edge: не работать в фоне после закрытия", "Закрытый Edge действительно закрывается и не тратит процессор и память во время игры."], en: ["Edge: don't run in the background after closing", "A closed Edge really closes and doesn't use CPU and memory during games."] },
+    { id: "bg.widgets_off", g: "bg", key: "HKLM\\SOFTWARE\\Policies\\Microsoft\\Dsh", p: "AllowNewsAndInterests", d: null, v: "0",
+      ru: ["Отключить виджеты Windows 11", "Панель виджетов с новостями и погодой перестаёт грузить контент в фоне. Работает после перезапуска Проводника или входа в систему."], en: ["Disable Windows 11 widgets", "The widgets board with news and weather stops loading content in the background. Takes effect after restarting Explorer or signing in again."] },
+    { id: "bg.feeds_off", g: "bg", key: "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Feeds", p: "EnableFeeds", d: null, v: "0",
+      ru: ["Отключить «Новости и интересы» Windows 10", "Лента новостей на панели задач Windows 10 перестаёт обновляться в фоне."], en: ["Disable Windows 10 News and Interests", "The Windows 10 taskbar news feed stops updating in the background."] },
+    { id: "bg.fth_off", g: "bg", key: "HKLM\\SOFTWARE\\Microsoft\\FTH", p: "Enabled", d: "1", v: "0",
+      ru: ["Отключить «защиту кучи» для падавших программ", "Если игра когда-то вылетала, Windows может навсегда включить ей медленный режим памяти (Fault Tolerant Heap). Твик это запрещает."], en: ["Disable the \"heap protection\" for crashed apps", "If a game ever crashed, Windows may permanently switch it to a slow memory mode (Fault Tolerant Heap). This tweak prevents that."] },
+    { id: "bg.nv_telemetry_off", g: "bg", key: "HKLM\\SYSTEM\\CurrentControlSet\\Services\\NvTelemetryContainer", p: "Start", d: "2", v: "4",
+      ru: ["NVIDIA: отключить службу телеметрии", "Служба NvTelemetryContainer перестаёт запускаться. Есть только у старых драйверов — на новых пункт не показывается."], en: ["NVIDIA: disable the telemetry service", "The NvTelemetryContainer service stops starting. Only older drivers have it — on newer ones this item is hidden."] }
   ];
 
   const PRESETS = [
     { id: "competitive", ru: "Киберспорт", en: "Esports", boost: { ru: "Высокий", en: "High" },
-      dru: "Максимум FPS и минимум задержки: V-Sync off, Low Latency, приоритеты, сеть без троттлинга, прямой ввод мыши.",
-      den: "Max FPS and minimum latency: V-Sync off, Low Latency, priorities, unthrottled network, raw mouse input.",
-      t: ["nv.vsync_off", "nv.low_latency", "nv.powermizer_max", "win.priority_separation", "win.gamedvr_user", "win.gamedvr_policy",
-          "net.throttling_off", "net.system_responsiveness", "mouse.accel_speed", "mouse.accel_threshold1", "mouse.accel_threshold2",
-          "mouse.data_queue", "kbd.data_queue", "sys.mmcss_games_priority", "sys.games_scheduling"] },
+      dru: "Максимум FPS и минимум задержки: игра на высоком приоритете, без фоновой записи Xbox и троттлинга, сеть без троттлинга, приоритет игровых задач, прямой ввод мыши. Самый агрессивный профиль.",
+      den: "Maximum FPS and minimum latency: high game priority, no Xbox background recording or throttling, no network throttling, game task priority, raw mouse input. The most aggressive profile.",
+      t: ["win.gamedvr_user", "win.gamedvr_policy", "win.gamebar_panel_off", "win.app_capture_off", "net.throttling_off", "net.system_responsiveness", "mouse.accel_speed", "mouse.accel_threshold1", "mouse.accel_threshold2", "sys.mmcss_games_priority", "sys.games_scheduling", "power.throttling_off"] },
     { id: "balanced", ru: "Баланс", en: "Balanced", boost: { ru: "Выше обычного", en: "Above normal" },
-      dru: "Хороший прирост без крайностей. V-Sync и мышь не трогаются.",
-      den: "A solid gain without extremes. V-Sync and the mouse are left alone.",
-      t: ["nv.low_latency", "nv.powermizer_max", "nv.shader_cache", "win.priority_separation", "win.gamedvr_user", "net.throttling_off", "net.system_responsiveness"] },
+      dru: "Хороший прирост без крайностей: игра выше фона, без фоновой записи Xbox, сеть без троттлинга. Мышь и приоритеты планировщика не трогаем.",
+      den: "A good boost without extremes: game above background apps, no Xbox background recording, no network throttling. Mouse and scheduler priorities are left alone.",
+      t: ["win.gamedvr_user", "win.gamebar_panel_off", "win.app_capture_off", "net.throttling_off", "net.system_responsiveness"] },
     { id: "quality", ru: "Качество", en: "Quality", boost: { ru: "Обычный", en: "Normal" },
-      dru: "Минимальное вмешательство для одиночных игр, где важнее картинка и стабильность.",
-      den: "Minimal changes for single-player games where image and stability matter more.",
-      t: ["nv.powermizer_max", "nv.shader_cache", "win.gamedvr_user"] }
+      dru: "Минимальное вмешательство: только отключение фоновой записи Xbox. Для одиночных игр, где важнее картинка и стабильность.",
+      den: "Minimal intervention: only Xbox background recording is disabled. For single-player games where visuals and stability matter more.",
+      t: ["win.gamedvr_user", "win.app_capture_off"] }
   ];
 
   const PROFILES = [
@@ -1027,14 +1065,15 @@ footer a { color: var(--muted); }
       den: "The summary: how many tweaks are on, whether OPEN has admin rights, whether NVIDIA is found and a game is running.",
       lru: ["«Оптимизировать всё» и «Откатить всё»", "Оверлей FPS одной кнопкой"], len: ["“Optimize all” and “Revert all”", "FPS overlay in one click"] },
     { icon: "bolt", ru: "Оптимизация", en: "Optimization",
-      dru: "18 твиков реестра в шести группах. У каждого видно параметр и значение.",
-      den: "18 registry tweaks in six groups. Each shows its parameter and value.",
-      lru: ["Windows и планировщик, видеокарта, NVIDIA", "Питание, сеть, мышь и клавиатура", "Пометка, если нужна перезагрузка"],
-      len: ["Windows & scheduler, GPU, NVIDIA", "Power, network, mouse & keyboard", "A note when a reboot is needed"] },
+      dru: "29 твиков реестра в семи группах и проверка системы: что мешает FPS и как это исправить.",
+      den: "29 registry tweaks in seven groups and a system check: what hurts FPS and how to fix it.",
+      lru: ["Windows, видеокарта, NVIDIA и AMD, питание, сеть, мышь", "Фон и обновления: Edge, виджеты, раздача обновлений", "Проверка: сбросившиеся твики, XMP, двухканал, ReBAR, оверлеи"],
+      len: ["Windows, GPU, NVIDIA and AMD, power, network, mouse", "Background & updates: Edge, widgets, update sharing", "Check: reset tweaks, XMP, dual channel, ReBAR, overlays"] },
     { icon: "pad", ru: "Пресеты", en: "Presets",
       dru: "Что применять для каждой игры: Киберспорт, Баланс, Качество или ничего.",
       den: "What to apply per game: Esports, Balanced, Quality or nothing.",
-      lru: ["20 встроенных игровых профилей", "Свой пресет для каждой игры", "Приоритет процесса и снятие EcoQoS"], len: ["20 built-in game profiles", "A preset per game", "Process priority and EcoQoS removal"] },
+      lru: ["20 встроенных игровых профилей", "Расширенный буст при каждом запуске игры", "«Найти лучшие ядра» и ядра только для игры", "Фон ниже приоритетом, режим питания «Максимальная производительность»"],
+      len: ["20 built-in game profiles", "Extended boost on every game start", "Find the best cores, and cores for the game only", "Background at lower priority, Best performance power mode"] },
     { icon: "play", ru: "Игры", en: "Games",
       dru: "Настройки внутри самих игр, с копией файла перед правкой.",
       den: "Settings inside the games themselves, with a file copy before every change.",
@@ -1043,13 +1082,13 @@ footer a { color: var(--muted); }
     { icon: "chart", ru: "Производительность", en: "Performance",
       dru: "Мониторинг железа, замеры и история игровых сессий.",
       den: "Hardware monitoring, benchmarks and game session history.",
-      lru: ["Бенчмарк «до / после» на 15, 30 или 60 секунд", "Анализ узкого места: CPU или GPU", "Сессии за 30 дней, экспорт в CSV"],
-      len: ["Before / after benchmark for 15, 30 or 60 seconds", "Bottleneck analysis: CPU or GPU", "30 days of sessions, CSV export"] },
+      lru: ["Бенчмарк «до / после» на 15, 30 или 60 секунд", "После игры: во что упёрся FPS и советы под ваше железо", "Сессии за 30 дней, экспорт в CSV"],
+      len: ["Before / after benchmark for 15, 30 or 60 seconds", "After a game: what limited FPS, with tips for your hardware", "30 days of sessions, CSV export"] },
     { icon: "wrench", ru: "Инструменты", en: "Tools",
       dru: "Разовые действия и ручные настройки, которые кнопка «Оптимизировать» не трогает.",
       den: "One-off actions and manual settings that “Optimize all” never touches.",
-      lru: ["Очистка TEMP, кэша шейдеров и памяти", "Профиль NVIDIA (.nip) с откатом", "Проверка путей для анти-читов RP-серверов", "Приватность, интерфейс, схемы питания, HPET"],
-      len: ["Cleanup of TEMP, shader cache and memory", "NVIDIA profile (.nip) with revert", "Path check for RP server anti-cheats", "Privacy, UI, power plans, HPET"] },
+      lru: ["Очистка TEMP, кэша шейдеров и памяти", "Проверка путей для анти-читов RP-серверов", "Приватность, интерфейс, схемы питания, HPET"],
+      len: ["Cleanup of TEMP, shader cache and memory", "Path check for RP server anti-cheats", "Privacy, UI, power plans, HPET"] },
     { icon: "chip", ru: "Система", en: "System",
       dru: "Всё, что относится к самой Windows.",
       den: "Everything about Windows itself.",
@@ -1068,8 +1107,8 @@ footer a { color: var(--muted); }
     { icon: "gear", ru: "Настройки", en: "Settings",
       dru: "Как OPEN ведёт себя вокруг игры и в системе.",
       den: "How OPEN behaves around games and in the system.",
-      lru: ["Автопилот, boost, усыпление фона, авто-откат", "Оверлей: угол экрана и горячая клавиша", "Автозапуск, доверенный режим, резервная копия", "Язык и обновления"],
-      len: ["Autopilot, boost, background suspend, auto-revert", "Overlay: screen corner and hotkey", "Autostart, trusted mode, backup", "Language and updates"] }
+      lru: ["Автопилот, приоритет игры, усыпление фона, авто-откат", "Оверлей: угол экрана и горячая клавиша", "Автозапуск, доверенный режим, резервная копия", "Язык и обновления"],
+      len: ["Autopilot, game priority, background suspend, auto-revert", "Overlay: screen corner and hotkey", "Autostart, trusted mode, backup", "Language and updates"] }
   ];
 
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -1143,7 +1182,7 @@ footer a { color: var(--muted); }
       menu: "МЕНЮ", ready: "Готов", home: "Главная", opt: "Оптимизация", presets: "Пресеты", games: "Игры", system: "Система", zapret: "Запрет",
       homeSub: "Оптимизация игр в один клик. Все изменения обратимы.", profile: "Профиль производительности",
       active: "твиков активно", optAll: "Оптимизировать всё", revAll: "Откатить всё",
-      access: "Доступ", accessV: "Запущено от администратора", gpu: "GPU", gpuV: "NVIDIA найдена, профили драйвера доступны",
+      access: "Доступ", accessV: "Запущено от администратора", gpu: "GPU", gpuV: "NVIDIA найдена, твики видеокарты доступны",
       game: "Игра", noGame: "Игра не запущена", running: "Counter-Strike 2 запущена",
       startGame: "Запустить CS2", stopGame: "Закрыть игру", gameRow: "Автопилот", gameRowD: "Запустите игру, и OPEN сам применит её пресет.",
       overlay: "Игровой оверлей", overlayD: "FPS, 1% low, фреймтайм и температуры поверх игры. Горячая клавиша Alt+F11.", showHide: "Показать / скрыть",
@@ -1198,7 +1237,7 @@ footer a { color: var(--muted); }
       menu: "MENU", ready: "Ready", home: "Home", opt: "Optimization", presets: "Presets", games: "Games", system: "System", zapret: "Zapret",
       homeSub: "One-click game optimization. Every change is reversible.", profile: "Performance profile",
       active: "tweaks active", optAll: "Optimize all", revAll: "Revert all",
-      access: "Access", accessV: "Running as administrator", gpu: "GPU", gpuV: "NVIDIA found, driver profiles available",
+      access: "Access", accessV: "Running as administrator", gpu: "GPU", gpuV: "NVIDIA found, GPU tweaks available",
       game: "Game", noGame: "No game running", running: "Counter-Strike 2 is running",
       startGame: "Launch CS2", stopGame: "Close game", gameRow: "Autopilot", gameRowD: "Start a game and OPEN applies its preset by itself.",
       overlay: "Game overlay", overlayD: "FPS, 1% low, frame time and temperatures on top of the game. Hotkey Alt+F11.", showHide: "Show / hide",
