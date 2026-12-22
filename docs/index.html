@@ -417,10 +417,10 @@ footer a { color: var(--muted); }
           <p class="lede" data-l="ru">Твики Windows, пресеты под игры и FPS поверх экрана. Включается одной кнопкой, откатывается так же.</p>
           <p class="lede" data-l="en">Windows tweaks, game presets and an on-screen FPS counter. One button turns it on, one takes it back.</p>
           <div class="hero-actions">
-            <a class="btn primary js-dl" href="https://github.com/pirogovv-collab/OPEN/releases/latest/download/OPEN-Setup.exe"><span data-l="ru">Скачать OPEN <span class="js-ver">0.7.9</span></span><span data-l="en">Download OPEN <span class="js-ver">0.7.9</span></span></a>
+            <a class="btn primary js-dl" href="https://github.com/pirogovv-collab/OPEN/releases/latest/download/OPEN-Setup.exe"><span data-l="ru">Скачать OPEN <span class="js-ver">0.8.0</span></span><span data-l="en">Download OPEN <span class="js-ver">0.8.0</span></span></a>
             <a href="#demo"><span data-l="ru">Попробовать в браузере</span><span data-l="en">Try it in the browser</span></a>
           </div>
-          <div class="hero-meta"><span data-l="ru">Версия <span class="js-ver">0.7.9</span> для Windows 10 и 11. Нужны права администратора.</span><span data-l="en">Version <span class="js-ver">0.7.9</span> for Windows 10 and 11. Needs administrator rights.</span></div>
+          <div class="hero-meta"><span data-l="ru">Версия <span class="js-ver">0.8.0</span> для Windows 10 и 11. Нужны права администратора.</span><span data-l="en">Version <span class="js-ver">0.8.0</span> for Windows 10 and 11. Needs administrator rights.</span></div>
           <div class="usage" id="usage" hidden><span id="usage-text"></span></div>
         </div>
       </div>
@@ -630,7 +630,7 @@ footer a { color: var(--muted); }
       <div class="install">
         <ol class="steps">
           <li><span class="step" data-dots="1">1</span><div><h3><span data-l="ru">Скачайте установщик</span><span data-l="en">Download the installer</span></h3>
-            <p data-l="ru">Файл OPEN-Setup-<span class="js-ver">0.7.9</span>.exe лежит на странице релизов GitHub.</p><p data-l="en">OPEN-Setup-<span class="js-ver">0.7.9</span>.exe is on the GitHub releases page.</p><p class="terms-note" data-l="ru">Как пользоваться каждой вкладкой, написано в <a href="manual.html">руководстве</a>. Устанавливая OPEN, вы принимаете <a href="terms.html">пользовательское соглашение</a>.</p><p class="terms-note" data-l="en">The <a href="manual.html">user guide</a> explains every tab. By installing OPEN you accept the <a href="terms.html">Terms of Use</a>.</p></div></li>
+            <p data-l="ru">Файл OPEN-Setup-<span class="js-ver">0.8.0</span>.exe лежит на странице релизов GitHub.</p><p data-l="en">OPEN-Setup-<span class="js-ver">0.8.0</span>.exe is on the GitHub releases page.</p><p class="terms-note" data-l="ru">Как пользоваться каждой вкладкой, написано в <a href="manual.html">руководстве</a>. Устанавливая OPEN, вы принимаете <a href="terms.html">пользовательское соглашение</a>.</p><p class="terms-note" data-l="en">The <a href="manual.html">user guide</a> explains every tab. By installing OPEN you accept the <a href="terms.html">Terms of Use</a>.</p></div></li>
           <li><span class="step" data-dots="2">2</span><div><h3><span data-l="ru">Запустите и разрешите права администратора</span><span data-l="en">Run it and allow administrator rights</span></h3>
             <p data-l="ru">Без них OPEN не сможет менять системный раздел реестра и считать кадры. Если SmartScreen покажет предупреждение, нажмите «Подробнее» и «Выполнить в любом случае».</p>
             <p data-l="en">OPEN needs them to change the system part of the registry and count frames. If SmartScreen shows a warning, click "More info" and "Run anyway".</p></div></li>
@@ -666,6 +666,21 @@ footer a { color: var(--muted); }
         <p data-l="en">On the first launch of a new version tweaks reset to Windows defaults, then OPEN offers auto-setup. DNS, removed apps and startup items aren't touched.</p>
       </div>
       <div class="versions" id="versions-list">
+        <details data-ver="0.8.0">
+          <summary><b>0.8.0</b><span><span data-l="ru">Откуда фризы, перегрев и новый вид</span><span data-l="en">Stutter causes, overheating and a new look</span></span></summary>
+          <ul data-l="ru">
+            <li><b>Откуда фризы.</b> После игры у каждого фриза видна причина: программа, которая грузила процессор, диск, память, сброс частоты или загрузка уровня. К самым частым — совет, что сделать.</li>
+            <li><b>Температура и частоты.</b> OPEN замечает перегрев процессора и видеокарты, лимит питания и работу ноутбука от батареи.</li>
+            <li><b>FPS в каждой игре.</b> Итоги игры и фризы записываются всегда, даже без оверлея.</li>
+            <li><b>Новый вид.</b> Чёрно-белый стиль: цифры, шкалы и иконки меню из точек, новая иконка OPEN.</li>
+          </ul>
+          <ul data-l="en">
+            <li><b>Where stutters come from.</b> After a game each stutter has a cause: a program loading the CPU, the disk, memory, throttling or level loading. The most frequent ones come with a tip.</li>
+            <li><b>Temperature and clocks.</b> OPEN detects CPU and GPU overheating, power limits and laptops running on battery.</li>
+            <li><b>FPS in every game.</b> Game stats and stutters are always recorded, even without the overlay.</li>
+            <li><b>New look.</b> A black-and-white style: numbers, meters and menu icons made of dots, a new OPEN icon.</li>
+          </ul>
+        </details>
         <details data-ver="0.7.9">
           <summary><b>0.7.9</b><span><span data-l="ru">Расширенный буст, лучшие ядра и честные твики</span><span data-l="en">Extended boost, best cores and honest tweaks</span></span></summary>
           <ul data-l="ru">
@@ -862,7 +877,7 @@ footer a { color: var(--muted); }
     <div class="wrap">
       <div class="cta">
         <h2><span data-l="ru">Поставьте OPEN и сравните FPS до и после</span><span data-l="en">Install OPEN and compare FPS before and after</span></h2>
-        <a class="btn primary js-dl" href="https://github.com/pirogovv-collab/OPEN/releases/latest/download/OPEN-Setup.exe"><span data-l="ru">Скачать OPEN <span class="js-ver">0.7.9</span></span><span data-l="en">Download OPEN <span class="js-ver">0.7.9</span></span></a>
+        <a class="btn primary js-dl" href="https://github.com/pirogovv-collab/OPEN/releases/latest/download/OPEN-Setup.exe"><span data-l="ru">Скачать OPEN <span class="js-ver">0.8.0</span></span><span data-l="en">Download OPEN <span class="js-ver">0.8.0</span></span></a>
       </div>
       <footer>
         <span>OPEN · 2026</span>
